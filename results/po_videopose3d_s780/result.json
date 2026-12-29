@@ -1,0 +1,32 @@
+{
+  "model": "po_videopose3d_s780",
+  "group": "POSE",
+  "stage": "S-train",
+  "metric": "MPJPE_skill",
+  "value": 0.5356822483652022,
+  "baseline": 0.0,
+  "criteria": {
+    "loss_drop": 0.8,
+    "metric_min": 0.3
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-30 00:33:58",
+  "extra": {
+    "params": 1151527,
+    "data": "synthetic articulated figures",
+    "light_reimplementation": true,
+    "seed": 780,
+    "bs": 256,
+    "train_min": 0.4,
+    "mpjpe_m": 0.10127881169319153,
+    "mpjpe_mean_pose_m": 0.2181239277124405,
+    "peak_vram_gb": 0.07,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": 0.18528719967231155,
+  "last10_loss": 0.10707343094050885,
+  "steps": 8000,
+  "gpu_h": 0.007,
+  "end": "2026-12-30 00:34:24"
+}
