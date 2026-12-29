@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "file": "po_videopose3d_model.pth",
+      "run": "po_videopose3d",
+      "sha256": "5f6bcac86d6b760916e8920166f4fff8cae9b65298af97f578f4268875ddddd3",
+      "mb": 4.6
+    }
+  ]
+}
